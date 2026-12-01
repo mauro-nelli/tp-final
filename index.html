@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Tienda de discos</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="./index.html"
+          ><img src="./img/vinilo1.svg" alt="logo de la tienda"
+        /></a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito"></span
+            ></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="inicio">
+        <h1>Bienvenido a nuestra tienda de discos</h1>
+        <p class="parrafo">
+          Encontrá discos clásicos y grandes álbumes para disfrutar de la música
+          como nunca antes.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="titulo-productos text-secondary">
+          Nuestra selección de discos
+        </h2>
+
+        <!-- Las tarjetas se generan desde js/index.js a partir de data/productos.json -->
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
+      </section>
+    </main>
+    <footer>
+      <p>Sitio realizado por Mauro Nelli para Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="./img/whatsapp.png" alt="logo-whatsapp" /></li>
+          <li><img src="./img/social.png" alt="logo-instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>

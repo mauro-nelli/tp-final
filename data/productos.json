@@ -1,0 +1,8 @@
+[
+  { "id": "1", "nombre": "KISS", "descripcion": "Destroyer", "precio": 25000, "img": "img/kiss.jpg", "alt": "imagen de disco de kiss" },
+  { "id": "2", "nombre": "The Doors", "descripcion": "Morrison Hotel", "precio": 20000, "img": "img/hotel.jpg", "alt": "imagen de disco de The Doors" },
+  { "id": "3", "nombre": "Daft Punk", "descripcion": "Random Access Memories", "precio": 32000, "img": "img/punk.jpg", "alt": "imagen de disco de Daft Punk" },
+  { "id": "4", "nombre": "Lou Reed", "descripcion": "Transformer", "precio": 47500, "img": "img/transformer.jpg", "alt": "imagen de disco de Lou Reed" },
+  { "id": "5", "nombre": "The Clash", "descripcion": "London Calling", "precio": 37000, "img": "img/clash.jpg", "alt": "imagen de disco de The Clash" },
+  { "id": "6", "nombre": "The Smiths", "descripcion": "Meat is Murder", "precio": 25800, "img": "img/meat.jpg", "alt": "imagen de disco de The Smiths" }
+]
